@@ -35,3 +35,10 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# C/C++
+*.o
+*.out
+*.exe
+benchmark
+a.out
